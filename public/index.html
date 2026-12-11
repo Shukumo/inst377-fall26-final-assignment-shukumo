@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>
+        Book Finder
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Find Your Next Book</h1>
+      <p>Search millions of titles by name, author, or subject, then save the ones you want to read.</p>
+      <form class="search-form" action="search.html" method="get">
+        <label class="sr-only" for="q" style="position:absolute;left:-9999px">Search books</label>
+        <input id="q" name="q" type="search" placeholder="Search by title, author, or subject" maxlength="100" required>
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="shelf" aria-hidden="true">
+        <i style="height:90px;background:#2f5d8a"></i><i style="height:120px;background:#e8a317"></i><i style="height:76px;background:#8a3f4d"></i><i style="height:104px;background:#3b7a66"></i><i style="height:132px;background:#6b4f9a"></i>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Classics to start with</h2>
+        <p class="muted">Pulled live from Open Library. Select a cover to look it up.</p>
+      </div>
+      <p id="status" class="status" role="status">Loading books…</p>
+      <div class="swiper" id="classics" hidden>
+        <div class="swiper-wrapper" id="slides"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Try a search</h2>
+      </div>
+      <div class="chips">
+        <a class="chip" href="search.html?q=Harry+Potter">Harry Potter</a>
+        <a class="chip" href="search.html?q=Octavia+Butler">Octavia Butler</a>
+        <a class="chip" href="search.html?q=cooking">Cooking</a>
+        <a class="chip" href="search.html?q=space+exploration">Space exploration</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Book data from the Open Library API.</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="common.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

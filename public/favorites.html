@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favorites – Book Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>
+        Book Finder
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="favorites.html" aria-current="page">Favorites</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-head">
+      <h1>My Favorite Books</h1>
+      <p id="count" class="muted"></p>
+    </section>
+
+    <p id="status" class="status" role="status">Loading your favorites…</p>
+    <ul id="list" class="book-list"></ul>
+
+    <section id="chartSection" hidden>
+      <div class="section-head">
+        <h2>When your favorites were first published</h2>
+        <p class="muted">Number of saved books by decade.</p>
+      </div>
+      <div class="chart-box"><canvas id="decadeChart" role="img" aria-label="Bar chart of saved books by decade of first publication"></canvas></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Book data from the Open Library API.</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="common.js"></script>
+  <script src="favorites.js"></script>
+</body>
+</html>

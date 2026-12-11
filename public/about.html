@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About – Book Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>
+        Book Finder
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="prose">
+      <h1>About Book Finder</h1>
+      <p>Book Finder helps you search for books and keep a short list of the ones you want to read. Search by title, author, or subject, open a book to see more detail, and save it to your favorites. The Favorites page also charts when your saved books were first published.</p>
+      <p>This site is a course project for INST377 at the University of Maryland.</p>
+    </section>
+
+    <section>
+      <div class="section-head" style="margin-bottom:12px"><h2>How to use it</h2></div>
+      <ol class="steps">
+        <li><div><strong>Search</strong>Type a title, author, or subject on the Home or Search page and select Search.</div></li>
+        <li><div><strong>Look closer</strong>Select Details on a result to see the cover, subjects, page count, and number of editions.</div></li>
+        <li><div><strong>Save a book</strong>Select Save. The book appears on the Favorites page, where you can remove it at any time.</div></li>
+      </ol>
+    </section>
+
+    <section class="prose">
+      <h2>Where the data comes from</h2>
+      <p>Book information and covers come from the <a href="https://openlibrary.org/developers/api">Open Library API</a>. Saved favorites are stored in a Supabase database.</p>
+    </section>
+
+    <section class="prose">
+      <h2>Supported browsers</h2>
+      <p>Current versions of Chrome, Edge, Firefox, and Safari on desktop. The layout also adapts to phone screens on iOS Safari and Android Chrome.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">Book data from the Open Library API.</footer>
+</body>
+</html>

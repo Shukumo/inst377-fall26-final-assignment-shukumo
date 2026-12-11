@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search – Book Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>
+        Book Finder
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html" aria-current="page">Search</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-head">
+      <h1>Search books</h1>
+      <form class="search-form" id="searchForm">
+        <label for="q" style="position:absolute;left:-9999px">Search books</label>
+        <input id="q" name="q" type="search" placeholder="Search by title, author, or subject" maxlength="100" required>
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </section>
+
+    <section>
+      <h2 id="heading" hidden></h2>
+      <p id="status" class="status" role="status"></p>
+      <ul id="results" class="book-list"></ul>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detailTitle"></dialog>
+
+  <footer class="site-footer">Book data from the Open Library API.</footer>
+
+  <script src="common.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>
