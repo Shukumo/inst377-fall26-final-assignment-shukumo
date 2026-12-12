@@ -188,4 +188,15 @@ if (require.main === module) {
   });
 }
 
+
+app.get('/api/debug-env', (req, res) => {
+  res.json({
+    vercelEnv: process.env.VERCEL_ENV,
+    hasUrl: !!process.env.SUPABASE_URL,
+    hasKey: !!process.env.SUPABASE_KEY,
+    hasAnon: !!process.env.SUPABASE_ANON_KEY,
+    hasPublishable: !!process.env.SUPABASE_PUBLISHABLE_KEY,
+  });
+});
+
 module.exports = app;
